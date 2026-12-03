@@ -17,6 +17,14 @@ func _ready() -> void:
 	Music.stop()
 	$Sprite2D.position = SceneLoader.soul_screen_pos
 	
+	if Global.options.no_hit_mode:
+		$AnimationPlayer.play("gameover_nohit")
+		await $AnimationPlayer.animation_finished
+		SceneLoader.goto_last_gamestate()
+		return
+	
+	$AnimationPlayer.play("gameover")
+	
 	if Global.cause_of_death == "cat_clock":
 		$Extra.play("cat_clock")
 	Global.cause_of_death = ""
@@ -39,11 +47,17 @@ func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("confirm"):
 		Sound.play(preload("uid://dbxc1pv4kqsht"))
 		choice_made = true
-		$AnimationPlayer.play("leave")
-		Music.stop()
-		await get_tree().create_timer(3.0).timeout
-		SceneLoader.goto_last_gamestate()
-		return
+		if choice == 0:
+			$AnimationPlayer.play("leave")
+			Music.stop()
+			await get_tree().create_timer(3.0).timeout
+			SceneLoader.goto_last_gamestate()
+			return
+		elif choice == 1:
+			$AnimationPlayer.play("giveup")
+			Music.stop()
+			await $AnimationPlayer.animation_finished
+			get_tree().quit()
 	
 	match choice:
 		0:

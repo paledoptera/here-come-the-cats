@@ -2117,9 +2117,6 @@ position = Vector2(1617, 67)
 [node name="SoulFriend" parent="TutorialAparatus" index="0" unique_id=443094051]
 modulate = Color(1, 1, 1, 0)
 
-[node name="Flash" parent="TutorialAparatus/SoulFriend" index="7" unique_id=1076581337]
-rotation = -1.5707964
-
 [node name="Camera2D" parent="TutorialAparatus/SoulFriend" index="10" unique_id=8599560]
 enabled = false
 limit_top = 16
@@ -2335,12 +2332,16 @@ position = Vector2(2482, 246)
 shape = SubResource("RectangleShape2D_d0u6y")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1167831393]
+bus = &"Sounds"
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1559840553]
+bus = &"Sounds"
 
 [node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=716947404]
+bus = &"Sounds"
 
 [node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=785859308]
+bus = &"Sounds"
 
 [node name="Dess" type="Node2D" parent="." unique_id=1337964808]
 script = ExtResource("28_7p4iv")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cm35xergmk7vf"]
+
+[ext_resource type="Script" uid="uid://0yvxjr7l4e5n" path="res://goto_gaster_log.gd" id="1_7mgbg"]
+
+[node name="GotoGasterLog" type="Node" unique_id=525557875]
+script = ExtResource("1_7mgbg")

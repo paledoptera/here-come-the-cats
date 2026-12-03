@@ -73,12 +73,10 @@ func _process(delta: float) -> void:
 		quicktime_event.move()
 		
 		if not quicktime_event.check():
-			print("SHIT")
 			event_disabled = ind
 			
 	
 	if event_disabled != -1:
-		print("SHIT")
 		quicktimes[event_disabled].active = false
 		quicktimes[event_disabled].do_attack(true)
 		quicktimes.erase(event_disabled)

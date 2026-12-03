@@ -86,11 +86,12 @@ script/source = "extends Bullet
 const PARTICLE = preload(\"uid://bjho8f8gw78rd\")
 
 func destroy() -> void:
-	var particle = PARTICLE.instantiate()
-	get_parent().add_child(particle)
-	particle.emitting = true
-	particle.finished.connect(particle.queue_free)
-	
+	if not Global.save_file.simplify_vfx:
+		var particle = PARTICLE.instantiate()
+		get_parent().add_child(particle)
+		particle.emitting = true
+		particle.finished.connect(particle.queue_free)
+		
 	Sound.play(preload(\"uid://dg4bj4ew6vni\"),0.5,randf_range(0.7,1.0))
 	Sound.play(preload(\"uid://b5a2ojoyp4oyr\"),0.5,randf_range(0.9,1.1))
 	
@@ -219,9 +220,6 @@ big_shot_needs_tp = false
 
 [node name="Grazer" parent="SoulFriend" index="5" unique_id=1156557386]
 collision_mask = 0
-
-[node name="Flash" parent="SoulFriend" index="7" unique_id=1076581337]
-rotation = -1.5707964
 
 [node name="Camera2D" type="Camera2D" parent="SoulFriend" unique_id=8599560]
 limit_top = -214

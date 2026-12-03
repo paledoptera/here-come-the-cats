@@ -987,7 +987,7 @@ libraries/ = SubResource("AnimationLibrary_t8423")
 autoplay = &"credits"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1246253023]
-volume_db = -6.0
+bus = &"Music"
 
 [node name="CatPartyLine" parent="." unique_id=1995562823 instance=ExtResource("5_22ray")]
 position = Vector2(-100, 484)

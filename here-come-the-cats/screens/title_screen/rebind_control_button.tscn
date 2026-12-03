@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://dx4pfybfyloog"]
+
+[ext_resource type="Script" uid="uid://boq64rv8yfinh" path="res://screens/title_screen/rebind_control_button.gd" id="1_pkjkn"]
+[ext_resource type="FontVariation" uid="uid://72sk30ahlloh" path="res://shared/theme/fonts/default_textbox.tres" id="2_m12c0"]
+[ext_resource type="Texture2D" uid="uid://c4ikhyexhqs04" path="res://shared/sprites/down_arrow.png" id="3_xs0nr"]
+[ext_resource type="Texture2D" uid="uid://cspl3vb6v4dwt" path="res://shared/sprites/controller_buttons.png" id="4_m12c0"]
+
+[sub_resource type="Theme" id="Theme_7rakj"]
+default_font = ExtResource("2_m12c0")
+default_font_size = 32
+
+[sub_resource type="Animation" id="Animation_xs0nr"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Key1:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [""]
+}
+
+[sub_resource type="Animation" id="Animation_m12c0"]
+resource_name = "waiting"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Key1:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", ".", "..", "...", "..", "."]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xs0nr"]
+_data = {
+&"RESET": SubResource("Animation_xs0nr"),
+&"waiting": SubResource("Animation_m12c0")
+}
+
+[node name="Action1" type="Control" unique_id=1720192282 groups=["hotkey_button", "menu_option"]]
+custom_minimum_size = Vector2(228, 28)
+layout_mode = 3
+anchors_preset = 0
+focus_mode = 2
+script = ExtResource("1_pkjkn")
+metadata/_custom_type_script = "uid://cc5k140pvhkn2"
+
+[node name="Label" type="RichTextLabel" parent="." unique_id=1623206580]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+theme = SubResource("Theme_7rakj")
+theme_override_fonts/normal_font = ExtResource("2_m12c0")
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+bbcode_enabled = true
+text = "Action"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Key1" type="RichTextLabel" parent="." unique_id=1963981878]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -21.0
+offset_right = -21.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+theme = SubResource("Theme_7rakj")
+theme_override_fonts/normal_font = ExtResource("2_m12c0")
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+bbcode_enabled = true
+scroll_active = false
+autowrap_mode = 0
+horizontal_alignment = 2
+
+[node name="Key2" type="RichTextLabel" parent="." unique_id=281094020]
+modulate = Color(0.38928655, 0.38928664, 0.38928658, 1)
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -21.0
+offset_right = -21.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-100, 0)
+theme = SubResource("Theme_7rakj")
+theme_override_fonts/normal_font = ExtResource("2_m12c0")
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+bbcode_enabled = true
+scroll_active = false
+autowrap_mode = 0
+horizontal_alignment = 2
+
+[node name="Key3" type="RichTextLabel" parent="." unique_id=1919102060]
+modulate = Color(0.38928655, 0.38928664, 0.38928658, 1)
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -21.0
+offset_right = -21.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(200, 0)
+theme = SubResource("Theme_7rakj")
+theme_override_fonts/normal_font = ExtResource("2_m12c0")
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/bold_italics_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
+theme_override_font_sizes/mono_font_size = 32
+bbcode_enabled = true
+scroll_active = false
+autowrap_mode = 0
+horizontal_alignment = 2
+
+[node name="ControllerButton" type="Sprite2D" parent="." unique_id=1542454182]
+position = Vector2(266, 17)
+texture = ExtResource("4_m12c0")
+hframes = 8
+
+[node name="Arrow" type="Sprite2D" parent="." unique_id=786607758]
+position = Vector2(198, 17)
+rotation = -1.5707964
+texture = ExtResource("3_xs0nr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1744232589]
+libraries/ = SubResource("AnimationLibrary_xs0nr")
+
+[connection signal="selected" from="." to="." method="_on_selected"]

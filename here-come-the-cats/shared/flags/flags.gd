@@ -22,6 +22,7 @@ class StoryFlags:
 		set(value):
 			phase2_dess_start_hp = clamp(value,250,500)
 	var phase2_friend_start_hp: int = 1200
+	var secret_ending_triggered: bool = false
 
 
 var battle = BattleFlags.new()

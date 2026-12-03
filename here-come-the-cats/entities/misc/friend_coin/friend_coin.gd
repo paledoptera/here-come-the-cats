@@ -14,9 +14,13 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	else:
 		EventBus.large_coin_collected.emit()
 	
-	var effect = EFFECT.instantiate()
-	get_parent().add_child(effect)
-	effect.global_position = global_position
-	
+	if not Global.save_file.simplify_vfx:
+		var effect = EFFECT.instantiate()
+		if get_owner():
+			get_owner().add_child(effect)
+		else:
+			get_parent().add_child(effect)
+		effect.global_position = global_position
+		
 	queue_free()
 	

@@ -69,6 +69,23 @@ size = Vector2(509, 16)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_limfy"]
 size = Vector2(19.5, 59)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vbiet"]
+size = Vector2(350, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_60m73"]
+size = Vector2(74.5, 70)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n7k62"]
+size = Vector2(29.25, 44)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n7k62"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 1, 0, 1)
+
 [node name="TrickHouse" type="Node2D" unique_id=709242782]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1168786282]
@@ -368,11 +385,71 @@ shape = SubResource("RectangleShape2D_j78ut")
 position = Vector2(-7.75, 283.5)
 shape = SubResource("RectangleShape2D_limfy")
 
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D2" unique_id=906002365]
+position = Vector2(236.5, 322)
+shape = SubResource("RectangleShape2D_vbiet")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBody2D2" unique_id=621124126]
+position = Vector2(99, 363)
+shape = SubResource("RectangleShape2D_60m73")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1229362439]
+position = Vector2(374, 363)
+shape = SubResource("RectangleShape2D_60m73")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="StaticBody2D2" unique_id=418687610]
+position = Vector2(424, -47)
+shape = SubResource("RectangleShape2D_60m73")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="StaticBody2D2" unique_id=641424629]
+position = Vector2(359.375, -34)
+shape = SubResource("RectangleShape2D_n7k62")
+
 [node name="PipeBlockerBullet" parent="." unique_id=194047947 instance=ExtResource("4_limfy")]
 position = Vector2(481, 182)
+damage = 5
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1967037474]
 modulate = Color(0.51673955, 0.1845552, 0.36255714, 1)
 position = Vector2(238, 160)
 scale = Vector2(2, 2)
 texture = ExtResource("9_s3nkv")
+
+[node name="OldHouse14" type="Panel" parent="." unique_id=1868030817]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 62.0
+offset_top = 331.0
+offset_right = 99.0
+offset_bottom = 364.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_n7k62")
+
+[node name="OldHouse15" type="Panel" parent="." unique_id=1322959771]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 337.0
+offset_top = 331.0
+offset_right = 374.0
+offset_bottom = 364.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_n7k62")
+
+[node name="OldHouse16" type="Panel" parent="." unique_id=1506793918]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 61.0
+offset_top = 314.0
+offset_right = 236.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_n7k62")

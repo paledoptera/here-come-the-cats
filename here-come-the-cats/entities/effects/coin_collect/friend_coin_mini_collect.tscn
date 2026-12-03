@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bxqe0sybtpeif"]
 
+[ext_resource type="Script" uid="uid://bojel38em7i3g" path="res://entities/effects/coin_collect/friend_coin_mini_collect.gd" id="1_3rfo0"]
 [ext_resource type="Texture2D" uid="uid://c3vxo2fu0q202" path="res://entities/misc/friend_coin/res/friend_coin_mini_bounce.png" id="1_m1bqs"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3rfo0"]
@@ -212,6 +213,7 @@ _data = {
 
 [node name="FriendCoinMiniCollect" type="Node2D" unique_id=1241475465]
 z_index = 500
+script = ExtResource("1_3rfo0")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=736591184]
 scale = Vector2(2, 2)

@@ -5,6 +5,7 @@ signal menu_closed
 
 @export var menus: Dictionary[Node,MenuConfigResource]
 var menu_stack: Array[Control] = []
+var can_go_back: bool = true
 
 
 func _ready() -> void:
@@ -77,6 +78,8 @@ func _focus_first_control(menu: Control) -> void:
 
 func _focus_indexed_option(menu: Control, index: int = 0) -> void:
 	var options = Tools.find_children_in_group(menu, "menu_option", true)
+	if not options:
+		return
 	if options[index] is RPGMenuButton:
 		options[index].soundless_focus = true
 	options[index].grab_focus()
@@ -94,5 +97,6 @@ func _find_first_focusable(node: Node) -> Control:
 	return null
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("cancel"):
-		close_menu()
+	if menu_stack and can_go_back:
+		if event.is_action_pressed("cancel"):
+			close_menu()

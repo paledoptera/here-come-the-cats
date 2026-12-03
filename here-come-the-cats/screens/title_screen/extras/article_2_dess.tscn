@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://bojg6ue4mda1"]
+
+[ext_resource type="Texture2D" uid="uid://dmgom4skyth04" path="res://screens/title_screen/extras/res/old_credits.png" id="1_k4yro"]
+[ext_resource type="Texture2D" uid="uid://bnclr7st7k1iu" path="res://screens/title_screen/extras/res/old_dess.png" id="2_d2nit"]
+[ext_resource type="Texture2D" uid="uid://btje3qt5llkwn" path="res://screens/title_screen/extras/res/dess_sketches.png" id="2_iihur"]
+[ext_resource type="Texture2D" uid="uid://rm16w25alglv" path="res://minigames/here_come_the_cats/res/dess.png" id="3_f7grx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c0v8t"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2nit"]
+atlas = ExtResource("3_f7grx")
+region = Rect2(0, 386, 64, 58)
+
+[node name="Article" type="Control" unique_id=206394906]
+custom_minimum_size = Vector2(429, 1400)
+custom_maximum_size = Vector2(429, 1400)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 429.0
+offset_bottom = 1000.0
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1842469060]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -681.0
+offset_bottom = -649.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "- Dess -"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="Text1" type="RichTextLabel" parent="." unique_id=1388996080]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "Dess' design didn't go through too much iteration, though she was \"ellaborated on\" from her original concept.
+
+Initially I didn't have much in mind for her character other than \"punk rock girl\", but eventually it became a weird mix of Susie, Noelle and Asa from Chainsaw Man.
+
+[color=darkgray](Initial sketch of Credits Dess)"
+fit_content = true
+scroll_active = false
+
+[node name="Text2" type="RichTextLabel" parent="." unique_id=1968621621]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 580.0
+offset_bottom = 580.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "The fandom-consensus for Dess' design is already pretty solid, so I took elements from the most popular designs and added some touches of my own.
+
+"
+fit_content = true
+scroll_active = false
+
+[node name="Text3" type="RichTextLabel" parent="." unique_id=1613737149]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 653.0
+offset_right = -129.0
+offset_bottom = 653.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "Long black hair, plaid shirt, ripped jeans, you get the picture.
+
+I added the shoes she has in her room in chapter 4, then as a finishing touch I gave her a red nose, a purple choker and subtle purple/black lipstick.
+
+The image of her having a goth makeup palette made out of the blood of the FRIENDs or something is pretty funny."
+fit_content = true
+scroll_active = false
+
+[node name="Text4" type="RichTextLabel" parent="." unique_id=905763937]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 897.0
+offset_bottom = 897.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "At this point I started working with Kordacpz (who mainly did the awesome FRIEND lipsyncing in phase 1).
+
+They were a pretty big help with figuring out some of the finer details of the design."
+fit_content = true
+scroll_active = false
+
+[node name="Text5" type="RichTextLabel" parent="." unique_id=103438071]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1307.0
+offset_bottom = 1307.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "I like to imagine this version of Dess as a badass who's also kind of a girlfailure. 
+This was inspired by my friend [fade]SpoofyMaru[/fade]Anyways
+"
+fit_content = true
+scroll_active = false
+
+[node name="Page" type="Node2D" parent="." unique_id=735195052]
+position = Vector2(0, 24)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=834341413]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 244.0
+offset_right = 427.0048
+offset_bottom = 573.0
+texture = ExtResource("1_k4yro")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=1525685248]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 996.0
+offset_right = 427.0048
+offset_bottom = 1325.0
+texture = ExtResource("2_iihur")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=964574021]
+texture_filter = 2
+layout_mode = 0
+offset_left = 303.0
+offset_top = 764.0
+offset_right = 427.57895
+offset_bottom = 863.0
+texture = ExtResource("2_d2nit")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=714060005]
+texture_filter = 1
+layout_mode = 0
+offset_left = 282.0
+offset_top = 642.0
+offset_right = 458.0
+offset_bottom = 761.0
+texture = SubResource("AtlasTexture_d2nit")
+expand_mode = 1
+stretch_mode = 4

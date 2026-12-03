@@ -19,7 +19,6 @@ func player_turn_end() -> void:
 		Party.enemy[0].attack_list = preload("uid://dkx2t1d6e7qst")
 	
 	if battle.turn >= 4:
-		print("TESTICLE")
 		Party.enemy[0].dialogue.clear()
 	
 	

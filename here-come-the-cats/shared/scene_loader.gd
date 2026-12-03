@@ -5,6 +5,7 @@ const TITLE_SCREEN = preload("uid://bo0085uf4akr6")
 const GAME_OVER = preload("uid://coe5g12bxe24k")
 const PHASE1 = preload("uid://ddmjcvocbt7r1")
 const END_CUTSCENE = preload("uid://bnoydr27bs3on")
+const GASTER_LOG = preload("uid://bxmwjtfcn60ev")
 
 enum GameState { TITLE, PROLOGUE, PHASE1, PHASE2, END}
 

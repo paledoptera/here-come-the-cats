@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://l2i32ottywxk"]
+
+[ext_resource type="Texture2D" uid="uid://cdhp3svs08ftb" path="res://screens/title_screen/extras/res/paledoptera-twilight-savanna-render.png" id="2_4sgka"]
+[ext_resource type="Texture2D" uid="uid://bwmrcl24kqfla" path="res://screens/title_screen/extras/res/ancient_mockup.png" id="3_4rra1"]
+[ext_resource type="Texture2D" uid="uid://dtsylnomkk8gn" path="res://screens/title_screen/extras/res/ancient_sketch.png" id="3_tgkkn"]
+[ext_resource type="Texture2D" uid="uid://cy2k6drm40mhe" path="res://screens/title_screen/extras/res/early_mockup.png" id="4_h342a"]
+[ext_resource type="Texture2D" uid="uid://ba7uuccb5c6mb" path="res://screens/title_screen/extras/res/original_sketch.png" id="7_76ttu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c0v8t"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+
+[node name="Article" type="Control" unique_id=206394906]
+custom_minimum_size = Vector2(429, 2300)
+custom_maximum_size = Vector2(429, 2300)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 429.0
+offset_bottom = 1000.0
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1842469060]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -1128.0
+offset_bottom = -1096.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "- Initial Sketches -"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="Text1" type="RichTextLabel" parent="." unique_id=1388996080]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+text = "The idea to make a small self-contained FRIEND battle using the cat clock gimmick stuck with me.
+
+One day, while bored at work, I sketched out a mockup:
+
+"
+fit_content = true
+scroll_active = false
+
+[node name="Text2" type="RichTextLabel" parent="." unique_id=1211606983]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 492.0
+offset_bottom = 492.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+text = "The layout of the fight was partially inspired by a dream I had (which I go into more detail about in the Developer Commentary for this game).
+
+The biggest difference was instead of being Dess, the original idea was actually for the character you play to be the Vessel. I would have probably used my \"chapter 5\" Vessel design, which was inspired by another weird dream I had."
+fit_content = true
+scroll_active = false
+
+[node name="Text3" type="RichTextLabel" parent="." unique_id=673417029]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 969.0
+offset_bottom = 969.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "Months later, my amazing beautiful girlfriend Aria showed me a really cool Deltarune animation by Faz. It was a music video for a song I had never heard before...
+
+[color=red][shake]Here Come the Cats by Waitress[/shake][/color]
+
+I instantly fell in love with the band. I loved the tone of the song, and instantly thought \"wow, this would be absolutely perfect for that rhythm-based FRIEND idea I had\".
+
+At this point, I was working on Dream Warden (a traditional fan-battle game that I'm making with Angelvision), so I had a work-in-progress Deltarune engine I could use. I started messing around and making more mockups...
+
+"
+fit_content = true
+scroll_active = false
+
+[node name="Page" type="Node2D" parent="." unique_id=735195052]
+position = Vector2(0, 24)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=834341413]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 153.0
+offset_right = 427.0048
+offset_bottom = 482.0
+texture = ExtResource("7_76ttu")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=2121328371]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 651.0
+offset_right = 427.0048
+offset_bottom = 980.0
+texture = ExtResource("2_4sgka")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=852759197]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 1688.0
+offset_right = 427.0048
+offset_bottom = 2017.0
+texture = ExtResource("3_4rra1")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=427134716]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 1987.0
+offset_right = 427.0048
+offset_bottom = 2316.0
+texture = ExtResource("4_h342a")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=733076665]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 1259.0
+offset_right = 544.0
+offset_bottom = 1679.0
+texture = ExtResource("3_tgkkn")
+expand_mode = 1
+stretch_mode = 4

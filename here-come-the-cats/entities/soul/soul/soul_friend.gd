@@ -172,7 +172,8 @@ func _physics_process(delta: float) -> void:
 
 
 	if dashing:
-		$PinkParticles.emitting = true
+		if not Global.save_file.simplify_vfx:
+			$PinkParticles.emitting = true
 		$Sprite2D/HeartbeatEffect.modulate = $Sprite2D/HeartbeatEffect.modulate.lerp(Color.WHITE,0.5)
 		$Flash.modulate = $Flash.modulate.lerp(Color.WHITE,0.1)
 	else:

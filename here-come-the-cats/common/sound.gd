@@ -5,6 +5,7 @@ var mono_sounds: Dictionary[String, AudioStreamPlayer] = {}
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	
 
 func play(p_sound: AudioStream, p_volume := 1.0, pitch:= 1.0, polyphony := true) -> void:
 	var audio_player: AudioStreamPlayer
@@ -22,6 +23,7 @@ func play(p_sound: AudioStream, p_volume := 1.0, pitch:= 1.0, polyphony := true)
 		add_child(audio_player)
 	
 	audio_player.stream = p_sound
+	audio_player.bus = "Sounds"
 	audio_player.volume_linear = p_volume
 	audio_player.pitch_scale = pitch
 	audio_player.play()

@@ -1,0 +1,17 @@
+
+Version 1.1 - The Cherry on Top
+
+- Added extra content to the Extras menu -> This includes a few articles about the design process, some buttons to replay the credits and watch the developer commentary, and ???
+- Added an options menu to the title screen -> This consists of volume sliders, an option to toggle the on-screen lyrics in Phase 1 and a "simplify VFX" option that reduces the amount of particles on-screen.
+- Added control re-mapping, due to popular demand.
+- Added a "give up" sequence to the Game Over screen
+- Additionally, if you're playing on no-hit mode, drastically shortened the Game Over animation and added an automatic continue.
+- Buffed BloodHeal in Phase 2 -> It now heals 120 HP, up from 80 HP
+- Added CHANNEL 363
+
+
+Bugfixes:
+- Added some extra geometry to the buildings in phase 1 -> Previously some sections were skippable by moving along the very top or bottom of the screen. This has been fixed.
+- Removed a debug restart hotkey that was accidentally left in-game
+- Adjusted controller bindings -> Re-bound the default "swap soul" action from the "start" button to the left joypad button. This should be slightly more sane.
+- Fixed damage values on Pink blockers in phase 1

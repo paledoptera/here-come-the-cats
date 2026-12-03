@@ -1847,6 +1847,12 @@ script/source = "extends RichTextLabel
 
 @export var other_box: RichTextLabel
 
+func _ready() -> void:
+	if Global.save_file.hide_song_lyrics:
+		visible = false
+	else:
+		visible = true
+
 func _process(delta: float) -> void:
 	other_box.text = text
 "
@@ -2589,6 +2595,7 @@ tab_size = 2
 horizontal_alignment = 1
 
 [node name="DialogueBox2" type="RichTextLabel" parent="UI" unique_id=151941393 node_paths=PackedStringArray("other_box")]
+unique_name_in_owner = true
 use_parent_material = true
 custom_minimum_size = Vector2(640, 115)
 clip_contents = false
@@ -2616,6 +2623,7 @@ visible_characters = 0
 visible_ratio = 0.0
 script = SubResource("GDScript_v4cn4")
 other_box = NodePath("../CustomLyrics/DialogueBox3")
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect2" type="ColorRect" parent="UI" unique_id=614965318]
 anchors_preset = 15

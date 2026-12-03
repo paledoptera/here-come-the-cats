@@ -21,7 +21,6 @@ func add_event(event: BattleEvent, undo: bool):
 				EventBus.battle_event.emit("tp_add",tp_amount)
 				event.data["tp"] = tp_amount
 			elif undo == true:
-				print("FUCK")
 				var other_event = find_same_event(event)
 				EventBus.battle_event.emit("tp_sub",other_event.data["tp"])
 				queue.erase(event)

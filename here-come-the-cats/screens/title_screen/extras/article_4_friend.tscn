@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://dr4r0o08g0c10"]
+
+[ext_resource type="Texture2D" uid="uid://ckr26p1by40x0" path="res://screens/title_screen/extras/res/smileytv.png" id="1_v4mky"]
+[ext_resource type="Texture2D" uid="uid://b6ikoncwrdpbp" path="res://screens/title_screen/extras/res/smiles.jpg" id="2_64n72"]
+[ext_resource type="Texture2D" uid="uid://bi6lw27ydn7ge" path="res://screens/title_screen/extras/res/phase2_mockup_questionmark.png" id="3_jvwbf"]
+[ext_resource type="Texture2D" uid="uid://c0haqyx1h0bmd" path="res://screens/title_screen/extras/res/phase2_mockup_CAT.png" id="4_k21ai"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c0v8t"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+
+[node name="Article" type="Control" unique_id=206394906]
+custom_minimum_size = Vector2(429, 2650)
+custom_maximum_size = Vector2(429, 2650)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 429.0
+offset_bottom = 1000.0
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1842469060]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -1304.0
+offset_bottom = -1272.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "- FRIEND -"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="Text1" type="RichTextLabel" parent="." unique_id=1388996080]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "[color=red]* THIS SECTION WAS WRITTEN BEFORE DELTARUNE CHAPTER 6[/color]
+
+I like the idea of a FRIEND being a creature of chaos.
+I don't really see them as conscious, thinking beings, more something akin to a Titan.
+
+One thing I wanted to do was have FRIENDs in multiple artstyles, sort of an amazing-world-of-gumball-effect.
+
+I thought it'd be cool if, to pay tribute to the 
+pre-chapter 3 era, there were floating TVs with FRIEND faces on their screens which would talk to Dess. In my head I imagined something like the animated 
+Cheshyre cat scene from Alice in Wonderland.
+
+Kordacpz 
+"
+fit_content = true
+scroll_active = false
+
+[node name="Text2" type="RichTextLabel" parent="." unique_id=1211606983]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 551.0
+offset_bottom = 551.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "Kordacpz did an amazing job with animating these 
+TV-FRIENDs, they add so much character to phase 1 and I love how bouncy yet menacing they look.
+
+[color=darkgray](Early concept art by Kordacpz)"
+fit_content = true
+scroll_active = false
+
+[node name="Text3" type="RichTextLabel" parent="." unique_id=1526026071]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1281.0
+offset_bottom = 1281.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "Since a lot of phase 1 (and the song \"here come the cats\") is themed around bitter nostalgia, I thought it'd be fun to have Dess say the line \"I know it's somewhere\" in the prologue to imply that the FRIENDs are mimicking her.
+
+If the FRIENDs work something like titans or titan spawns, I'd imagine they can kind of morph their appearances to appear less or more frightening.
+
+I'd imagine Dess has an irrational fear of black cats, and Gaster is somewhat disturbed by them due to his trauma with quantum mechanics (ie. schrodinger's cat).
+
+Someone also asked me why the FRIENDs can spontaniously generate gold coins. It's partially a nod towards japanese lucky cats, and partially a nod towards how the colors pink and gold represent \"love and value\" in Deltarune."
+fit_content = true
+scroll_active = false
+
+[node name="Text4" type="RichTextLabel" parent="." unique_id=1948706704]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1939.0
+offset_bottom = 1939.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "I was listening to a bunch of Waitress songs while working on the game when I randomly came across 
+\"The Great Forever\". I instantly thought \"holy shit, this almost sounds like a Here Come the Cats part 2\". A lot of the lyrics also fit VERY well with Deltarune, so I drew out a conceptual \"phase 2\" for the game.
+
+On top of fitting with my Bergentruck idea of \"phase 1 cartoony friend, phase 2 grotesque terrifying friend\", I liked the idea of a desperation phase where you're being pulled towards FRIEND's mouth and have to dash at the right times to stop yourself from taking damage.
+
+CONCATENY was very fun to design, I started out by gathering a bunch of royalty free stock photos of cats and eyeballs and sort of photo-bashed them together until I had a vague silhouette of something creepy.
+
+From there I painted over some things, drew in some details, messed with the colors, and eventually cut it into pieces so I could animate it in-engine.
+
+I showed the design to a couple of friends and the most common reaction was \"WHAT THE FUCK IS THAT\", which was fantastic!
+
+(I did have another sketch for CONCATENY, but I thought it looked too edgy so I went for more of a body-horror vibe)"
+fit_content = true
+scroll_active = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=834341413]
+texture_filter = 2
+layout_mode = 0
+offset_left = 5.0
+offset_top = 307.0
+offset_right = 419.0048
+offset_bottom = 636.0
+texture = ExtResource("1_v4mky")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect6" type="TextureRect" parent="." unique_id=172629954]
+texture_filter = 2
+layout_mode = 0
+offset_left = 23.0
+offset_top = 654.0
+offset_right = 664.83655
+offset_bottom = 1262.0
+texture = ExtResource("2_64n72")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect7" type="TextureRect" parent="." unique_id=314664860]
+texture_filter = 2
+layout_mode = 0
+offset_left = 15.0
+offset_top = 1605.0
+offset_right = 421.42612
+offset_bottom = 1990.0
+texture = ExtResource("3_jvwbf")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect8" type="TextureRect" parent="." unique_id=1815203892]
+texture_filter = 2
+layout_mode = 0
+offset_left = 11.0
+offset_top = 2425.0
+offset_right = 417.42612
+offset_bottom = 2810.0
+texture = ExtResource("4_k21ai")
+expand_mode = 1
+stretch_mode = 4

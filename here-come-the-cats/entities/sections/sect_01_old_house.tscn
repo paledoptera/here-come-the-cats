@@ -68,6 +68,12 @@ size = Vector2(257, 16)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nfcoj"]
 size = Vector2(154.5, 16)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wpqqt"]
+size = Vector2(350, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fvr52"]
+size = Vector2(74.5, 70)
+
 [node name="Node2D" type="Node2D" unique_id=709242782]
 
 [node name="OldHouse" type="Panel" parent="." unique_id=1635334405]
@@ -115,6 +121,45 @@ offset_left = -54.0
 offset_top = -20.0
 offset_right = 189.0
 offset_bottom = -13.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_w5hf4")
+
+[node name="OldHouse13" type="Panel" parent="." unique_id=1851735547]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 309.0
+offset_right = 191.5
+offset_bottom = 320.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_w5hf4")
+
+[node name="OldHouse14" type="Panel" parent="." unique_id=745884647]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 329.0
+offset_right = 54.0
+offset_bottom = 362.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_w5hf4")
+
+[node name="OldHouse15" type="Panel" parent="." unique_id=393447393]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 292.0
+offset_top = 329.0
+offset_right = 329.0
+offset_bottom = 362.5
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2, 2)
@@ -276,6 +321,7 @@ position = Vector2(390, 52)
 damage = 5
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1168786282]
+collision_priority = 10.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1165847083]
 position = Vector2(-7, 97.5)
@@ -316,6 +362,18 @@ shape = SubResource("RectangleShape2D_nfcoj")
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1254176589]
 position = Vector2(191.5, 306)
 shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D" unique_id=1212964249]
+position = Vector2(191.5, 320)
+shape = SubResource("RectangleShape2D_wpqqt")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBody2D" unique_id=1443712136]
+position = Vector2(54, 361)
+shape = SubResource("RectangleShape2D_fvr52")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="StaticBody2D" unique_id=900595622]
+position = Vector2(329, 361)
+shape = SubResource("RectangleShape2D_fvr52")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1753774135]
 modulate = Color(0.51673955, 0.1845552, 0.36255714, 1)

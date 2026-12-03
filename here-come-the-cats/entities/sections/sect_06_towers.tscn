@@ -29,6 +29,12 @@ size = Vector2(37, 261.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(21, 106)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m1lj5"]
+size = Vector2(218, 244)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pt6qq"]
+size = Vector2(306, 382)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0mjyo"]
 size = Vector2(162, 21)
 
@@ -221,8 +227,47 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -109.0
-offset_top = -11.0
-offset_bottom = -5.0
+offset_top = -228.0
+offset_bottom = -113.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_el6vb")
+
+[node name="OldHouse10" type="Panel" parent="Tower2" unique_id=341149314]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 333.0
+offset_top = -263.0
+offset_right = 485.5
+offset_bottom = -79.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_el6vb")
+
+[node name="OldHouse11" type="Panel" parent="Tower2" unique_id=60633838]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 321.0
+offset_top = -206.0
+offset_right = 487.0
+offset_bottom = -123.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme_override_styles/panel = SubResource("StyleBoxFlat_el6vb")
+
+[node name="OldHouse12" type="Panel" parent="Tower2" unique_id=491056217]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 320.0
+offset_top = 40.0
+offset_right = 486.0
+offset_bottom = 59.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2, 2)
@@ -235,8 +280,12 @@ linked_contraptions = [NodePath("../Door")]
 [node name="StaticBody2D" type="StaticBody2D" parent="Tower2" unique_id=708041991]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Tower2/StaticBody2D" unique_id=216453461]
-position = Vector2(0, -5)
-shape = SubResource("RectangleShape2D_g4v7s")
+position = Vector2(0, -121)
+shape = SubResource("RectangleShape2D_m1lj5")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Tower2/StaticBody2D" unique_id=1252148392]
+position = Vector2(486, -81)
+shape = SubResource("RectangleShape2D_pt6qq")
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="Tower2/StaticBody2D" unique_id=1400900190]
 position = Vector2(4, 10.5)
@@ -367,9 +416,12 @@ shape = SubResource("RectangleShape2D_4go0w")
 
 [node name="PipeBlockerBullet" parent="." unique_id=194047947 instance=ExtResource("5_qum7t")]
 position = Vector2(-62, 240)
+damage = 5
 
 [node name="PipeBlockerBullet2" parent="." unique_id=193339593 instance=ExtResource("5_qum7t")]
 position = Vector2(73, 240)
+damage = 5
 
 [node name="PipeBlockerBullet3" parent="." unique_id=558299627 instance=ExtResource("5_qum7t")]
 position = Vector2(785, 159)
+damage = 5

@@ -6,7 +6,6 @@ signal finished
 func player_turn_start() -> void:
 	await Party.get_tree().physics_frame
 	finished.emit()
-	print("WOOH")
 
 func player_turn_end() -> void:
 	await Party.get_tree().physics_frame

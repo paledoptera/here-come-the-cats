@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://fbi3w12twvlq"]
+
+[ext_resource type="Texture2D" uid="uid://btp77h4doj1xy" path="res://screens/title_screen/extras/res/pinkboss.png" id="1_6sq3d"]
+[ext_resource type="Texture2D" uid="uid://kpj24yc0ry6x" path="res://temp/tutorial_mockupo.png" id="2_ajk20"]
+[ext_resource type="Texture2D" uid="uid://wy7dhu8gvr8c" path="res://entities/soul/soul/res/soul.png" id="6_jr7nb"]
+[ext_resource type="Texture2D" uid="uid://c4ikhyexhqs04" path="res://shared/sprites/down_arrow.png" id="7_u24mf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c0v8t"]
+content_margin_left = 20.0
+content_margin_right = 20.0
+
+[node name="Article" type="Control" unique_id=206394906]
+custom_minimum_size = Vector2(429, 2500)
+custom_maximum_size = Vector2(429, 2500)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 429.0
+offset_bottom = 1000.0
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=1842469060]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -1230.0
+offset_bottom = -1198.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "- The Soul -"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="Text1" type="RichTextLabel" parent="." unique_id=1388996080]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 68.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "I had [color=yellow]\"Press C to switch between Pink and Gold\"[/color] in my head for a while, but I had a bit of trouble figuring out how exactly that idea should work.
+
+Gold is an easy one conceptually - it's just the 
+\"big shot\" yellow soul from the Spamton NEO fight.
+
+Pink was the tricky one. 
+Initially I thought it could be somewhat similar to the Purple soul, but I wasn't sure how that would work."
+fit_content = true
+scroll_active = false
+
+[node name="Text2" type="RichTextLabel" parent="." unique_id=1211606983]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 245.0
+offset_right = -104.0
+offset_bottom = 245.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+text = "\"Maybe there could be a vertical purple line over your character at all times, switching to \"Pink\" means you can only move up and down... no, that doesn't sound fun\""
+fit_content = true
+scroll_active = false
+
+[node name="Text3" type="RichTextLabel" parent="." unique_id=1708817068]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 371.0
+offset_bottom = 371.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "\"What if there was always 3 horizontal lines across the screen? Switching to Pink would just put you on the nearest line, and then it'd have the same controls as the Muffet fight...\""
+fit_content = true
+scroll_active = false
+
+[node name="Text4" type="RichTextLabel" parent="." unique_id=959466243]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 571.0
+offset_bottom = 571.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "The biggest design challenge was finding a REASON for switching to the Pink soul, rather than just staying as the Yellow soul forever. 
+
+At first I thought \"some bullets only damage you as yellow soul, they DON'T damage you as pink soul\", but that felt kinda lazy. I wanted something that feels more natural and, most importantly, [color=yellow]interesting[/color].
+
+I was pondering this before I played chapter 5, which gave me a new idea..."
+fit_content = true
+scroll_active = false
+
+[node name="Text5" type="RichTextLabel" parent="." unique_id=846429838]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1094.0
+offset_bottom = 1094.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_c0v8t")
+bbcode_enabled = true
+text = "I really liked the Mew Mew secret boss fight as it gave us a lot of weird and fun variations of the Purple soul mode.
+
+This one at the very end stuck out to me as I really liked how it felt, the momentum and the precise inputs you need to race down this one-track path...
+
+I came up with a new idea for the Pink soul mode that was essentially a combination of this variation and the Orange soul mode (also from chapter 5):
+
+\"What if there was a constant wavy one-track path throughout the level? If you're close to it, you can switch to the Pink soul mode, which is faster than Yellow and has momentum. You can also hold Z to dash, which can destroy obstacles\"
+
+After lots of coding and lots of playtesting, I found the movement really fun. It almost feels like the soul is drifting when you're on a curvy path, which I really liked, and is why I rounded almost every corner on pink-paths.
+
+I still had a bit of a problem with \"why would you switch to Pink instead of staying as Yellow?\", so I came up with a sort of compromise:
+
+[color=yellow]\"Shooting BIG SHOTs requires TP. The only way to get TP is to dash on a pink line, as if the friction is creating static electricity\".[/color]
+
+I do think I could have taught this mechanic a little bit better as it's a bit unintuitive. I'll keep in mind to have better teaching moments in future games of mine...
+
+Speaking of teaching moments, initially the Prologue didn't actually exist - the game would have started by jumping straight into phase 1. 
+
+Since the game is already throwing multiple new mechanics onto you at once during phase 1 though (the death clock being the biggest one), I thought it was important for people to learn how the pink soul works in a safe environment before throwing them into the battle.
+
+The Prologue was also a chance to do a little worldbuilding and give some character to Dess, so by the end it felt like a no-brainer to include.
+
+
+
+"
+fit_content = true
+scroll_active = false
+
+[node name="Page" type="Node2D" parent="." unique_id=735195052]
+position = Vector2(0, 24)
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=2076237622]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 762.0
+offset_right = 427.0048
+offset_bottom = 1091.0
+texture = ExtResource("1_6sq3d")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1920005194]
+texture_filter = 2
+layout_mode = 0
+offset_left = 13.0
+offset_top = 1945.0
+offset_right = 1035.0
+offset_bottom = 2845.0
+texture = ExtResource("2_ajk20")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="TextureRect3" unique_id=1825749653]
+texture_filter = 2
+layout_mode = 0
+offset_left = -234.0
+offset_top = 187.0
+offset_right = 788.0
+offset_bottom = 1087.0
+texture = ExtResource("2_ajk20")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="TextureRect3" unique_id=230364290]
+texture_filter = 2
+layout_mode = 0
+offset_left = -498.0
+offset_top = 364.0
+offset_right = 524.0
+offset_bottom = 1264.0
+texture = ExtResource("2_ajk20")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1187867187]
+position = Vector2(358, 245)
+points = PackedVector2Array(0, 0, 0, 100)
+width = 2.0
+default_color = Color(0.9372549, 0, 0.96862745, 1)
+
+[node name="Line2D2" type="Line2D" parent="." unique_id=1616163019]
+position = Vector2(53, 468)
+points = PackedVector2Array(0, 0, 300, 0)
+width = 2.0
+default_color = Color(0.9372549, 0, 0.96862745, 1)
+
+[node name="Line2D3" type="Line2D" parent="." unique_id=768182013]
+position = Vector2(53, 499)
+points = PackedVector2Array(0, 0, 300, 0)
+width = 2.0
+default_color = Color(0.9372549, 0, 0.96862745, 1)
+
+[node name="Line2D4" type="Line2D" parent="." unique_id=1071728171]
+position = Vector2(53, 533)
+points = PackedVector2Array(0, 0, 300, 0)
+width = 2.0
+default_color = Color(0.9372549, 0, 0.96862745, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=219943134]
+modulate = Color(0.9666667, 0, 1, 1)
+position = Vector2(358, 290)
+texture = ExtResource("6_jr7nb")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1283967508]
+modulate = Color(0.9666667, 0, 1, 1)
+position = Vector2(195, 500)
+texture = ExtResource("6_jr7nb")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1261165104]
+position = Vector2(358, 320)
+texture = ExtResource("7_u24mf")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1722460583]
+position = Vector2(358, 259)
+texture = ExtResource("7_u24mf")
+flip_v = true

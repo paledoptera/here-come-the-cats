@@ -46,7 +46,7 @@ metadata/_custom_type_script = "uid://cto2fxwpogr36"
 
 [sub_resource type="Resource" id="Resource_56w50"]
 script = ExtResource("8_vydok")
-amount = 80
+amount = 120
 metadata/_custom_type_script = "uid://wrd5a758xsyj"
 
 [sub_resource type="Resource" id="Resource_n3ghv"]
@@ -54,7 +54,7 @@ resource_name = "BloodHeal"
 script = ExtResource("3_o2431")
 name = &"BloodHeal"
 description = "Heals
-80HP"
+120HP"
 effects = Array[ExtResource("5_n4lmm")]([SubResource("Resource_56w50")])
 metadata/_custom_type_script = "uid://cto2fxwpogr36"
 
